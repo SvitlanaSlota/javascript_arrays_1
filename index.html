@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping_list_management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Shopping List Manager</h1>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Current Shopping List:</h2>
+            <div id="shopping-list-output"></div>
+        </div>
+
+        <div class="card action-section">
+            <h2>Add / Update Product</h2>
+            <input type="text" id="add-name-input" placeholder="Product Name" required>
+            <input type="number" id="add-quantity-input" placeholder="Quantity" min="1" value="1" required>
+            <input type="number" id="add-price-input" placeholder="Unit Price" min="0.01" step="0.01" required>
+            <button onclick="handleAddUpdate()">Add / Update</button>
+        </div>
+
+        <div class="card action-section">
+            <h2>Remove Product</h2>
+            <input type="text" id="remove-name-input" placeholder="Product Name to Remove">
+            <button class="remove-btn" onclick="handleRemove()">Remove</button>
+        </div>
+        
+        <p id="message-output"></p>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
